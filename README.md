@@ -1,1 +1,1 @@
-# astro-pixel
+# Proyecto intermodular Astro-Pixel
