@@ -2,4 +2,4 @@
 
 ## Introducción
 
-Esto será la introducción;
+Esto será la introducción.
